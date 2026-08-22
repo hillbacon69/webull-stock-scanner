@@ -1,35 +1,68 @@
 # Webull Stock Scanner
 
-Custom categorized scanner built with live Webull data.
+Live categorized scanner powered by Webull data + Grok.
 
-## Categories
+**Last Updated:** August 21, 2026 (evening)
 
-### Small Cap Runners
-High % movers under ~$2B market cap.
-Watchlist ID: openapi-04c1be6fe126482d9b185558bada670b
+## Active Watchlists (already in your Webull account)
 
-Symbols (examples from 2026-08-21):
-- RFAI, HOWL, USDE, KNRX, SDOT, AIAI, EXYN, LSTA, AMCI, NCTY, CANG, DTCX, ANY, HAIN, CAN
+### 1. Small Cap Runners
+Watchlist ID: `openapi-04c1be6fe126482d9b185558bada670b`
 
-### Mid Cap Momentum
-Roughly $1B–$10B range movers.
-Watchlist ID: openapi-d3ad0b1964684881b110980fbbd9f246
+Current strong names:
+- **RFAI** – Rf Acquisition Corp Ii
+- **HOWL** – Werewolf Therapeutics
+- **USDE** – StableCoinX Inc.
+- **KNRX** – Knorex Ltd.
+- **SDOT** – Sadot Group
+- **AIAI** – AIAI Holdings
+- **EXYN** – EXYN Technologies
+- **LSTA** – Lisata Therapeutics
+- **AMCI** – AMC Robotics
+- **NCTY** – The9 Ltd
+- **CANG** – Cango Inc
+- **DTCX** – DataCentreX
+- **ANY** – Sphere 3D
+- **HAIN** – Hain Celestial
+- **CAN** – Canaan Inc.
 
-Symbols: CRML, TMC, EMAT, ARCT, SUPX, VOGX, ISOU, ELMT, CYPH, PLTR
+### 2. Crypto Live
+Watchlist ID: `openapi-445af2e596b9424e8a2d5a2b8379b9b6`
 
-### High Cap Leaders
-Mega / Large caps (>$10B).
-Watchlist ID: openapi-6a53eb9a637647e2a3e930347e04bb7c
+- BTCUSD
+- ETHUSD
+- SOLUSD
+- XRPUSD
+- DOGEUSD
+- ADAUSD
+- AVAXUSD
+- LINKUSD
 
-Symbols: NVDA, AAPL, GOOGL, MSFT, AMZN, TSLA, META, AVGO, TSM, LLY, MU, AMD, JPM, WMT, XOM
+### 3. Mid Cap Momentum
+Watchlist ID: `openapi-d3ad0b1964684881b110980fbbd9f246`
 
-### Crypto Live
-Watchlist ID: openapi-445af2e596b9424e8a2d5a2b8379b9b6
+### 4. High Cap Leaders
+Watchlist ID: `openapi-6a53eb9a637647e2a3e930347e04bb7c`
 
-Symbols: BTCUSD, ETHUSD, SOLUSD, XRPUSD, DOGEUSD, ADAUSD, AVAXUSD, LINKUSD, DOTUSD, NEARUSD
+## Recommended Scanner Filters (Webull Screener)
+
+**Aggressive Small Cap Runner Setup:**
+- Price: $0.50 – $15
+- % Change: > +8%
+- Relative Volume: > 3.0
+- Volume: > 1,000,000
+- Market Cap: < $2 Billion
+
+**Clean Momentum Setup:**
+- Price: $2 – $20
+- % Change: > +5%
+- Relative Volume: > 2.5
+- Average Volume: > 500,000
 
 ## How to use
-Open Webull app → Watchlists → the new lists appear at the top.
-Refresh any time for latest movers.
+1. Open Webull app → Watchlists
+2. The four lists are already there
+3. Use the Screener for fresh names throughout the day
+4. This repo keeps a permanent record of setups
 
-Generated via Grok + Webull connection on 2026-08-21.
+Built and maintained with Grok + Webull connection.
